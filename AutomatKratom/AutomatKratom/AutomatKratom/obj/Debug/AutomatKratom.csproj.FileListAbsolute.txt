@@ -1,0 +1,31 @@
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.exe.config
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.exe
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.pdb
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.AssemblyReference.cache
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.Form1.resources
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.Properties.Resources.resources
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.GenerateResource.cache
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.CoreCompileInputs.cache
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.exe
+C:\Users\user_3132dd7d75\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.pdb
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.exe.config
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.exe
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.pdb
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.AssemblyReference.cache
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.Form1.resources
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.Properties.Resources.resources
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.GenerateResource.cache
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.CoreCompileInputs.cache
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.exe
+C:\Users\user_3132dd7d75.SKOLA2003\OneDrive - SŠ informatiky a ekonomiky Kolín, příspěvková organizace\škola\PRG\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.pdb
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.exe.config
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.exe
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\bin\Debug\AutomatKratom.pdb
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.AssemblyReference.cache
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.exe.config
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.Form1.resources
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.Properties.Resources.resources
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.GenerateResource.cache
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.csproj.CoreCompileInputs.cache
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.exe
+C:\Users\krystof.kosicky\Desktop\AutomatKratom\AutomatKratom\AutomatKratom\obj\Debug\AutomatKratom.pdb
